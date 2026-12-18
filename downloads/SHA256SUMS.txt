@@ -1,0 +1,3 @@
+edabb261c32fefed050f9d061dae8b0b0e18a95aed867b8523836378623dd257  PhotoLine-Mac-1.3.zip
+db62545c647bf53a25e1ca0e15d3126b60692501660669a6949acbca61b81ad0  PhotoLine-Web.zip
+bdb76879cabae9fa17771ce59d9c015b1dd3aad486bddc5ec6bfdf3a2175e452  PhotoLine-Windows-x64-preview.zip
